@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-
+// code working fine 28/08/2025 im about to keep chaging it
 export default function ScheduleApp() {
   const [events, setEvents] = useState(
     JSON.parse(localStorage.getItem("scheduleEvents")) || []
